@@ -1,16 +1,24 @@
-# routica2
+# Routica
 
-A new Flutter project.
+A Flutter habit-tracker app for building daily routines and staying consistent.
 
-## Getting Started
+## About
 
-This project is a starting point for a Flutter application.
+Routica helps you define your daily habits, check them off as you go, and keep your streak alive. Small daily wins, tracked simply.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Flutter** & **Dart**
+- Cross-platform: Android, iOS, web and desktop from one codebase
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Author
+
+Built by [Parsa Nasiri](https://github.com/Parsa-Nasiri) — AI agent & MCP developer, Telegram bot builder.
+Find me on [X](https://x.com/P10_Stark).
